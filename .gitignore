@@ -10,3 +10,6 @@
 # Local backups
 *.bak
 *~
+node_modules
+.next/
+tsconfig.tsbuildinfo
